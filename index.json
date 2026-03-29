@@ -1,0 +1,7891 @@
+[
+    {
+        "name": "Minecraft: Pocket Edition",
+        "cover": "favicon.png",
+        "folder": "mcpe",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Deadplate",
+        "cover": "favicon.png",
+        "folder": "deadplate",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Dumb Ways to Die 3",
+        "cover": "favicon.png",
+        "folder": "dwtd3",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Dumb Ways to Die 2",
+        "cover": "favicon.png",
+        "folder": "dwtd2",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Dumb Ways to Die 1",
+        "cover": "favicon.png",
+        "folder": "dwtd1",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Goober Dash",
+        "cover": "favicon.png",
+        "folder": "gooberdash",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "1 Date Danger",
+        "cover": "logo.ico",
+        "folder": "1datedanger",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Escape Road",
+        "cover": "logo.ico",
+        "folder": "escaperoad",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Granny",
+        "cover": "logo.ico",
+        "folder": "granny",
+        "tags": [
+            "Horror",
+            "Flash"
+        ]
+    },
+    {
+        "name": "The Coffin of Andy and Leyley",
+        "cover": "logo.ico",
+        "folder": "tcoaal",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Five Nights at Winstons",
+        "cover": "favicon.ico",
+        "folder": "fnaw",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Eaglercraft",
+        "cover": "favicon.png",
+        "folder": "eag",
+        "tags": [
+            "Sandbox",
+            "Action"
+        ]
+    },
+    {
+        "name": "UNTITLED GOOSE GAME",
+        "cover": "goose.png",
+        "folder": "untitledgoosegame",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Five Nights at Epsteins",
+        "cover": "image.jpg",
+        "folder": "fnae",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Danganronpa: Trigger Happy Havoc",
+        "cover": "image.webp",
+        "folder": "danganronpa",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "In Stars and Time",
+        "cover": "image.webp",
+        "folder": "in-stars-and-time",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Iron Lung",
+        "cover": "image.webp",
+        "folder": "iron-lung",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Anton Blast",
+        "cover": "image.webp",
+        "folder": "antonblast",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Jumbo Mario",
+        "cover": "image.jpg",
+        "folder": "jumbo-mario",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Peaks of Yore",
+        "cover": "splash.png",
+        "folder": "peaks-of-yore",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Bacon May Die",
+        "cover": "splash.png",
+        "folder": "baconmaydie",
+        "tags": [
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Elevator Hitch",
+        "cover": "icon/icon.png",
+        "folder": "elevatorhitch",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Level Devil",
+        "cover": "TemplateData/logo.png",
+        "folder": "leveldevil",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Super Liquid Soccer",
+        "cover": "index.144x144.png",
+        "folder": "superliquidsoccer",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "ABANDONED",
+        "cover": "TemplateData/logo.png",
+        "folder": "abandoned",
+        "tags": [
+            "Horror",
+            "Flash"
+        ]
+    },
+    {
+        "name": "GTA: Vice City",
+        "cover": "256x256.png",
+        "folder": "gtavc",
+        "tags": [
+            "Sandbox",
+            "Action",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Gorilla Tag",
+        "cover": "TemplateData/logo.png",
+        "folder": "gorillatag",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "NEEDY STREAMER OVERLOAD",
+        "cover": "TemplateData/logo.png",
+        "folder": "nso_fix",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "The Kid at the Back",
+        "cover": "app.ico",
+        "folder": "tkatb",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "osu!mania",
+        "cover": "app.ico",
+        "folder": "osumaniaweb",
+        "tags": [
+            "Rhythm"
+        ]
+    },
+    {
+        "name": "osu!",
+        "cover": "app.ico",
+        "folder": "webosu",
+        "tags": [
+            "Rhythm"
+        ]
+    },
+    {
+        "name": "Terraria",
+        "cover": "app.ico",
+        "folder": "terraria",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Ace Attorney Investigations",
+        "cover": "logo.png",
+        "folder": "aceattorneyinvestigations",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Ace Attorney: Trials and Tribulations",
+        "cover": "logo.png",
+        "folder": "aceattorneytnt",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Ace Attorney: Justice for All",
+        "cover": "logo.png",
+        "folder": "aceattorneyjusticeforall",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Ace Attorney: Apollo Justice",
+        "cover": "logo.png",
+        "folder": "aceattorneyapollojustice",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Deltatraveler",
+        "cover": "logo.jpg",
+        "folder": "deltatraveler",
+        "tags": [
+            "RPG",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Apes VS Helium",
+        "cover": "logo.jpg",
+        "folder": "apesvshelium",
+        "tags": [
+            "Fighting",
+            "Unity"
+        ]
+    },
+    {
+        "name": "RE:RUN",
+        "cover": "logo.jpg",
+        "folder": "rerun",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Raft",
+        "cover": "logo.jpg",
+        "folder": "raft",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Solar Smash",
+        "cover": "logo.jpg",
+        "folder": "solar-smash",
+        "tags": [
+            "Fighting",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Pizza Tower: Scoutdingo",
+        "cover": "favicon.png",
+        "folder": "pizzatowerscoutdingo",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Oneshot",
+        "cover": "images/load/niko-oneshot.gif",
+        "folder": "oneshot",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Duck Life 8",
+        "cover": "logo.jpg",
+        "folder": "ducklife8",
+        "tags": [
+            "Puzzle",
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Customer Support",
+        "cover": "logo.jpg",
+        "folder": "customersupport",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Celeste",
+        "cover": "logo.jpg",
+        "folder": "celestefull",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Baldurs Gate 2",
+        "cover": "logo.jpg",
+        "folder": "baldurs-gate-2",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Block Blast",
+        "cover": "logo.jpg",
+        "folder": "blockblast",
+        "tags": [
+            "Sandbox",
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Fears to Fathom: Home Alone",
+        "cover": "logo.jpg",
+        "folder": "fearstofathom",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Famidash D-Sides (Geometry Dash)",
+        "cover": "logo.jpg",
+        "folder": "famidashdsides",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Famidash C-Sides (Geometry Dash)",
+        "cover": "logo.jpg",
+        "folder": "famidashcsides",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Famidash B-Sides (Geometry Dash)",
+        "cover": "logo.jpg",
+        "folder": "famidashbsides",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Famidash (Geometry Dash)",
+        "cover": "logo.jpg",
+        "folder": "famidash",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Portal",
+        "cover": "portal.jpeg",
+        "folder": "portal",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Granny 3",
+        "cover": "logo.jpg",
+        "folder": "granny3",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Granny 2",
+        "cover": "logo.jpg",
+        "folder": "granny2",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Granny",
+        "cover": "logo.jpg",
+        "folder": "granny1",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Black Navy War 2",
+        "cover": "logo.jpg",
+        "folder": "blacknavywar2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "They Are Coming",
+        "cover": "theyarecoming.webp",
+        "folder": "theyarecoming",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Schoolboy Runaway",
+        "cover": "schoolboyrunaway.webp",
+        "folder": "schoolboyrunaway",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Pokemon Yellow",
+        "cover": "pokemon-yellow---button-1558057648010.webp",
+        "folder": "pokemonyellow",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Unbound",
+        "cover": "pokemon-unbound.jpg",
+        "folder": "pokemonunbound",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Stadium",
+        "cover": "pokemonstadium.jpeg",
+        "folder": "pokemonstadium",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Emerald Crest",
+        "cover": "pokemonemerald-sq-1644346782465.webp",
+        "folder": "pokemonemeraldcrest",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon HeartGold",
+        "cover": "heart.jpg",
+        "folder": "pokemonheartgold",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon SoulSilver",
+        "cover": "pokemon-soulsilver-version_cmaq.600.webp",
+        "folder": "pokemonsoulsilver",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Snap",
+        "cover": "pokemonsnap.jpeg",
+        "folder": "pokemonsnap",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Silver",
+        "cover": "pokemon-silver---button-1558057647925.jpg",
+        "folder": "pokemonsilver",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Sapphire",
+        "cover": "pokemonsapphire.jpg",
+        "folder": "pokemonsapphire",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Ruby",
+        "cover": "pokemonruby.jpeg",
+        "folder": "pokemonruby",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Red",
+        "cover": "pokemonred.jpg",
+        "folder": "pokemonred",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Platinum",
+        "cover": "pokemonplatinum.jpeg",
+        "folder": "pokemonplatinum",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Mystery Dungeon",
+        "cover": "pokemonmysterydungeon.png",
+        "folder": "pokemonmysterydungeon",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Diamond",
+        "cover": "logo.avif",
+        "folder": "pokemondiamond",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon LeafGreen",
+        "cover": "leafgreen.jpeg",
+        "folder": "pokemonleafgreen",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Gold",
+        "cover": "pokemongold.jpg",
+        "folder": "pokemongold",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon FireRed",
+        "cover": "pokemonfirered.jpg",
+        "folder": "pokemonfirered",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Emerald",
+        "cover": "pokemonemerald-sq-1644346782465.webp",
+        "folder": "pokemonemerald",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Crystal",
+        "cover": "pokemoncrystal-1639519080473.webp",
+        "folder": "pokemoncrystal",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Pokemon Blue",
+        "cover": "pokemonblue.jpg",
+        "folder": "pokemonblue",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "wipEout",
+        "cover": "cover.webp",
+        "folder": "wipegame",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Traffic Jam 3D",
+        "cover": "cover.jpeg",
+        "folder": "trafficjam3d",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Tanuki Sunset",
+        "cover": "cover.jpeg",
+        "folder": "tanukisunset",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Super Smash Flash 2",
+        "cover": "cover.jpg",
+        "folder": "supersmashflash2",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Stick War",
+        "cover": "cover.jpeg",
+        "folder": "stickwar",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "SONIC.EXE",
+        "cover": "cover.jpg",
+        "folder": "sonic.exe",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Penrose",
+        "cover": "assets/icons/android-icon-144x144.png",
+        "folder": "penrose",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Mortal Kombat 3",
+        "cover": "cover.jpg",
+        "folder": "mk3",
+        "tags": [
+            "Fighting",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Cooking Mama 2",
+        "cover": "cookingmama2-1669747571380.resized.jpg",
+        "folder": "cookingmama2",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Cooking Mama",
+        "cover": "cookingmama-1652736908091.webp",
+        "folder": "cookingmama",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Cave Story",
+        "cover": "cover.webp",
+        "folder": "cavestory",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Agario Lite",
+        "cover": "cover.png",
+        "folder": "agariolite",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Achilles",
+        "cover": "cover.jpg",
+        "folder": "achilles",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Jedi Knight: Dark Forces II",
+        "cover": "jkdf.jpeg",
+        "folder": "openjkdf2",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Super Mario Construct",
+        "cover": "icons/loading-logo.png",
+        "folder": "supermarioconstruct",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Processor Tycoon",
+        "cover": "proctyc.png",
+        "folder": "processortycoon",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Vex X3M 2",
+        "cover": "vexx3m2.jpg",
+        "folder": "vex-x3m2",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Vex X3M",
+        "cover": "vexx3m.jpg",
+        "folder": "vex-x3m",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Vex Challenges",
+        "cover": "vexchal.jpeg",
+        "folder": "vex-challenges",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Plants vs. Zombies 2: Gardenless",
+        "cover": "pvz.png",
+        "folder": "pvzge",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Moto X3M 3",
+        "cover": "moto-x3m3.avif",
+        "folder": "motox3m3",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Idle Dice",
+        "cover": "assets/img/smallicon/smallIcon72.png",
+        "folder": "idledice",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Jackpot Crash Course",
+        "cover": "rip.png",
+        "folder": "jackpot-crash-course",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "MY BOYFRIEND",
+        "cover": "cover.png",
+        "folder": "myboyfriend",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Rot In Paradise",
+        "cover": "rip.png",
+        "folder": "rotinparadise",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Married In Red",
+        "cover": "mir.png",
+        "folder": "marriedinred",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "BFB 5B",
+        "cover": "bfb5b.jpg",
+        "folder": "bfb5b",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Vex 8",
+        "cover": "v8.jpeg",
+        "folder": "vex-8",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Indian Truck Driving Simulator",
+        "cover": "itds.png",
+        "folder": "indian-truck",
+        "tags": [
+            "Racing",
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Mad Shark",
+        "cover": "ms.jpg",
+        "folder": "mad-shark",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Moto X3M 2",
+        "cover": "motox3m2.png",
+        "folder": "motox3m2",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Balatro",
+        "cover": "b.png",
+        "folder": "balatro",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Minesweeper Plus",
+        "cover": "mp.jpeg",
+        "folder": "minesweeperplus",
+        "tags": [
+            "Puzzle",
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Tattletail",
+        "cover": "tattletail.jpg",
+        "folder": "tattletail",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Succubox",
+        "cover": "succubox.ico",
+        "folder": "succubox",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Punch-Out!!",
+        "cover": "punchout.jpg",
+        "folder": "punchout",
+        "tags": [
+            "Fighting",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "PaRappa the Rapper",
+        "cover": "ptr.jpeg",
+        "folder": "parappatherapper",
+        "tags": [
+            "Rhythm",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Legend of Zelda",
+        "cover": "loz.jpg",
+        "folder": "legendofzelda",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "The Impossible Quiz 2",
+        "cover": "the-impossible-quiz-2.avif",
+        "folder": "theimpossiblequiz2",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Tanks",
+        "cover": "logo.jpeg",
+        "folder": "tanks",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Super Mario Flash 2",
+        "cover": "smf2.jpg",
+        "folder": "supermarioflash2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Super Mario Flash",
+        "cover": "smf.png",
+        "folder": "supermarioflash",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Stick RPG",
+        "cover": "srpg.webp",
+        "folder": "stickrpg",
+        "tags": [
+            "RPG",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Red Ball 2",
+        "cover": "rb2.png",
+        "folder": "redball2",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Portal 2D",
+        "cover": "p2d.jpg",
+        "folder": "portal2d",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Interactive Buddy",
+        "cover": "ib.jpeg",
+        "folder": "interactivebuddy",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Fancy Pants Adventures 3",
+        "cover": "fp3.avif",
+        "folder": "fancypantsadventure3",
+        "tags": [
+            "Platformer",
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Factory Balls 4",
+        "cover": "fb4.png",
+        "folder": "factoryballs4",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Factory Balls 3",
+        "cover": "fb3.jpg",
+        "folder": "factoryballs3",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Factory Balls 2",
+        "cover": "fb2.png",
+        "folder": "factoryballs2",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Earn to Die 2",
+        "cover": "image.png",
+        "folder": "earntodie2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "American Racing 2",
+        "cover": "images.jpeg",
+        "folder": "americanracing2",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "American Racing",
+        "cover": "american-racing.jpg",
+        "folder": "americanracing1",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Achievement Unlocked 3",
+        "cover": "cover.png",
+        "folder": "achievementunlocked3",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Conway's Game Of Life",
+        "cover": "logo.jpg",
+        "folder": "life",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Getting Over It",
+        "cover": "goi.jpg",
+        "folder": "getting-over-it",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Milk inside a bag of milk inside a bag of milk",
+        "cover": "logo.webp",
+        "folder": "miabomiabom",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Milk outside a bag of milk outside a bag of milk",
+        "cover": "logo.webp",
+        "folder": "moabomoabom",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Jelly Drift",
+        "cover": "jd.png",
+        "folder": "jelly-drift",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Taisei Project",
+        "cover": "scythe.webp",
+        "folder": "talsei",
+        "tags": [
+            "Shooter"
+        ]
+    },
+    {
+        "name": "Factorish",
+        "cover": "image.png",
+        "folder": "factorish",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Football Bros",
+        "cover": "assets/favicon.png",
+        "folder": "footballbros",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Love Angel Syndrome",
+        "cover": "las.jpeg",
+        "folder": "loveangelsyndrome",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Tower Game",
+        "cover": "assets/block-rope.png",
+        "folder": "tower-game",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "UNDERRUN",
+        "cover": "logo.png",
+        "folder": "underrun",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Yandere Simulator",
+        "cover": "logo.png",
+        "folder": "yandere-simulator",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Stack Bounce",
+        "cover": "sb.jpeg",
+        "folder": "stackbounce",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Learn to Fly 3",
+        "cover": "cover.png",
+        "folder": "fly3",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papers, Please",
+        "cover": "logo.png",
+        "folder": "papersplease",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Ballistic Chickens",
+        "cover": "logo.png",
+        "folder": "ballisticchickens",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "FIRST KISS AT A SPOOKY SOIREE",
+        "cover": "fkaass.png",
+        "folder": "spookysoiree",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "BIOTOMATA",
+        "cover": "favicon.ico",
+        "folder": "biotomata",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Lo-Fi Room",
+        "cover": "lfr.jpeg",
+        "folder": "lofi-room",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Basketball FRVR",
+        "cover": "unnamed.png",
+        "folder": "basketball-frvr",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Bridge Race",
+        "cover": "unnamed (1).png",
+        "folder": "bridge-race",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "NGU Idle",
+        "cover": "nguidle.png",
+        "folder": "nguidle",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Cold Front",
+        "cover": "img/weather/snow.png",
+        "folder": "coldfront",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Slime Rancher",
+        "cover": "TemplateData/progressLogo.Dark.png",
+        "folder": "jellyrancher",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "slowroads",
+        "cover": "icon.svg",
+        "folder": "slowroads",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Deltarune",
+        "cover": "cover.png",
+        "folder": "deltarune",
+        "tags": [
+            "RPG",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Nazi Zombies: Portable",
+        "cover": "nzportable.ico",
+        "folder": "nzp",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Rhythm Heaven",
+        "cover": "rh.jpeg",
+        "folder": "rhythmheaven",
+        "tags": [
+            "Rhythm",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "JellyTruck",
+        "cover": "assets/truck/truck2_icon.png",
+        "folder": "jellytruck",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin: VS Tricky",
+        "cover": "logo.png",
+        "folder": "fnf-tricky",
+        "tags": [
+            "Rhythm",
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin: VS Sky",
+        "cover": "logo.png",
+        "folder": "fnf-sky",
+        "tags": [
+            "Rhythm",
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin: Mid-fight Masses",
+        "cover": "logo.png",
+        "folder": "fnf-sarventes",
+        "tags": [
+            "Rhythm",
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin: Neo",
+        "cover": "logo.png",
+        "folder": "fnf-neo",
+        "tags": [
+            "Rhythm"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin: X Miku",
+        "cover": "logo.png",
+        "folder": "fnf-miku",
+        "tags": [
+            "Rhythm"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin: Vs Hex",
+        "cover": "logo.png",
+        "folder": "fnf-hex",
+        "tags": [
+            "Rhythm",
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin: B-Sides",
+        "cover": "logo.png",
+        "folder": "fnf-bside",
+        "tags": [
+            "Rhythm"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin: VS Whitty",
+        "cover": "logo.png",
+        "folder": "fnf-whitty",
+        "tags": [
+            "Rhythm",
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Amanda the Adventurer",
+        "cover": "logo.jpg",
+        "folder": "amanda-the-adventurer",
+        "tags": [
+            "Horror",
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Papa Louie 2",
+        "cover": "logo.png",
+        "folder": "papalouie2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papa Louie 3",
+        "cover": "logo.jpg",
+        "folder": "papalouie3",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Cactus McCoy 2",
+        "cover": "logo.jpg",
+        "folder": "cactusmccoy2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Cactus McCoy",
+        "cover": "logo.webp",
+        "folder": "cactusmccoy",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Kingsley's Customer Palooza",
+        "cover": "logo.jpg",
+        "folder": "customerpalooza",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Guppy Guard Express",
+        "cover": "logo.jpg",
+        "folder": "guppyguardexpress",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "JackSmith",
+        "cover": "logo.webp",
+        "folder": "jacksmith",
+        "tags": [
+            "RPG",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Steak and Jake: Midnight March",
+        "cover": "logo.jpg",
+        "folder": "midnightmarch",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papa's Cupcakeria",
+        "cover": "logo.jpg",
+        "folder": "papascupcakeria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papa Louie",
+        "cover": "logo.jpg",
+        "folder": "papalouie",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Spacebar Clicker",
+        "cover": "logo.jpg",
+        "folder": "spacebar-clicker",
+        "tags": [
+            "Sandbox",
+            "Action"
+        ]
+    },
+    {
+        "name": "OvO Dimensions",
+        "cover": "img.webp",
+        "folder": "ovo3",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "OvO 2",
+        "cover": "img.webp",
+        "folder": "ovo2",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Fish Rescue",
+        "cover": "logo.png",
+        "folder": "fish-rescue",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Speed Stars",
+        "cover": "logo.png",
+        "folder": "speed-stars",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Tomodachi Life",
+        "cover": "logo.jpg",
+        "folder": "tomodachilife",
+        "tags": [
+            "Puzzle",
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Half Life",
+        "cover": "favicon.ico",
+        "folder": "halflife",
+        "tags": [
+            "Shooter",
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "R.E.P.O.",
+        "cover": "logo.png",
+        "folder": "repo",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Human Expenditure Program",
+        "cover": "logo.webp",
+        "folder": "human-expenditure-program",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Hotline Miami",
+        "cover": "logo.png",
+        "folder": "hotline-miami",
+        "tags": [
+            "Shooter"
+        ]
+    },
+    {
+        "name": "The Deadseat",
+        "cover": "logo.png",
+        "folder": "deadseat",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Cuphead",
+        "cover": "logo.png",
+        "folder": "cuphead",
+        "tags": [
+            "Fighting",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Eat The Rich",
+        "cover": "logo.png",
+        "folder": "eattherich",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Buckshot Roulette",
+        "cover": "buckshot-roulette.apple-touch-icon.png",
+        "folder": "buckshot-roulette",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Baldi's Basics Classic Remastered",
+        "cover": "logo.png",
+        "folder": "baldi-remaster",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Bendy and the Ink Machine",
+        "cover": "logo.png",
+        "folder": "bendy",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "BERGENTRUCK",
+        "cover": "BERGENTRUCK_201X.apple-touch-icon.png",
+        "folder": "bergentruck",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Bloodmoney",
+        "cover": "logo.png",
+        "folder": "bloodmoney",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Do NOT Take This Cat Home",
+        "cover": "icons/icon.png",
+        "folder": "donottakethiscathome",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Mousepoint",
+        "cover": "images/logo.png",
+        "folder": "mousepoint",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Surf Go",
+        "cover": "logo.webp",
+        "folder": "surf",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Slender",
+        "cover": "logo.png",
+        "folder": "slender",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Doki Doki Literature Club Plus",
+        "cover": "game/images/LauncherAssets/DDLC logo.png",
+        "folder": "ddlcplus",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Doki Doki Literature Club",
+        "cover": "icons/web-icon.png",
+        "folder": "ddlc",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Bouncy Motors",
+        "cover": "icon.png",
+        "folder": "bouncymotors",
+        "tags": [
+            "Racing",
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Frostpunk Pico",
+        "cover": "logo.png",
+        "folder": "frostpunkpico",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Class of '09: The Flip Side",
+        "cover": "logo.png",
+        "folder": "co09flipside",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Class of '09: The Re-Up",
+        "cover": "logo.png",
+        "folder": "co09reup",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Class of '09",
+        "cover": "logo.png",
+        "folder": "co09",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Civ Clicker",
+        "cover": "images/piety.png",
+        "folder": "civclicker",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Stick With It",
+        "cover": "logo.png",
+        "folder": "stickwithit",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Kindergarten 2",
+        "cover": "logo.png",
+        "folder": "kindergarten2",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Kindergarten 3",
+        "cover": "logo.png",
+        "folder": "kindergarten3",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Kindergarten",
+        "cover": "logo.png",
+        "folder": "kindergarten1",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Lacey's Flash Games",
+        "cover": "icon.png",
+        "folder": "lacysflashgames",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Six Cats Under",
+        "cover": "logo.png",
+        "folder": "sixcatsunder",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "The Circle",
+        "cover": "img/ico144.png",
+        "folder": "thecircle",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Hardware Tycoon",
+        "cover": "icon-114.png",
+        "folder": "hardwaretycoon",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Bloons Player Pack 1",
+        "cover": "logo.jpg",
+        "folder": "bloonspp1",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bloons Player Pack 2",
+        "cover": "logo.jpg",
+        "folder": "bloonspp2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bloons Player Pack 3",
+        "cover": "logo.jpg",
+        "folder": "bloonspp3",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bloons Player Pack 4",
+        "cover": "logo.jpg",
+        "folder": "bloonspp4",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bloons Player Pack 5",
+        "cover": "logo.jpg",
+        "folder": "bloonspp5",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Hollow Knight",
+        "cover": "logo.jpg",
+        "folder": "hollowknight",
+        "tags": [
+            "Platformer",
+            "RPG",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Baldi's Basics Plus",
+        "cover": "cover.png",
+        "folder": "baldi-plus",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Crazy Cattle 3D",
+        "cover": "CrazyCattle3D.icon.png",
+        "folder": "crazycattle",
+        "tags": [
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Volley Random",
+        "cover": "cover.webp",
+        "folder": "volleyrandom",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Yumi Nikki",
+        "cover": "cover.png",
+        "folder": "yume-nikki",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Webfishing",
+        "cover": "logo.png",
+        "folder": "web-fishing",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Undertale Yellow",
+        "cover": "favicon.png",
+        "folder": "undertale-yellow",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Ultrakill",
+        "cover": "logo.png",
+        "folder": "ultrakill",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Undertale",
+        "cover": "logo.png",
+        "folder": "undertale",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "That's not my Neighbor",
+        "cover": "thats-not-my-neighbor.icon.png",
+        "folder": "thats-not-my-neighbor",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "People Playground",
+        "cover": "logo.jpg",
+        "folder": "peopleplayground",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Omori",
+        "cover": "icon/icon.png",
+        "folder": "omori",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "Milkman Karlson",
+        "cover": "Build/MILKMAN.jpg",
+        "folder": "milkman-karlson",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Ace Attorney: Pheonix Wright",
+        "cover": "logo.png",
+        "folder": "aceattorneyphoenixwright",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Antimatter Dimensions",
+        "cover": "icon.png",
+        "folder": "antimatterdimensions",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Mega Man",
+        "cover": "icon.png",
+        "folder": "megaman",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mega Man 2",
+        "cover": "icon.png",
+        "folder": "megaman2",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mega Man 3",
+        "cover": "icon.png",
+        "folder": "megaman3",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mega Man 4",
+        "cover": "icon.png",
+        "folder": "megaman4",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mega Man 5",
+        "cover": "icon.png",
+        "folder": "megaman5",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mega Man 6",
+        "cover": "icon.png",
+        "folder": "megaman6",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Happy Sheepies",
+        "cover": "logo.jpg",
+        "folder": "happy-sheepies",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Final Ninja",
+        "cover": "cover.png",
+        "folder": "final",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "The Sims - Busting Out",
+        "cover": "cover.png",
+        "folder": "bsims",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "SimCity 2000",
+        "cover": "cover.png",
+        "folder": "2000si",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "SimCity",
+        "cover": "cover.png",
+        "folder": "simcity",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Donkey Kong",
+        "cover": "cover.png",
+        "folder": "kong",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Sonic Advance 3",
+        "cover": "cover.png",
+        "folder": "3sadv",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Sonic Advance 2",
+        "cover": "cover.png",
+        "folder": "2sadv",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Sonic Advance",
+        "cover": "cover.png",
+        "folder": "sadvance",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Crazy Taxi",
+        "cover": "cover.png",
+        "folder": "crtaxi",
+        "tags": [
+            "Racing",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Sonic & Knuckles",
+        "cover": "cover.png",
+        "folder": "knuck",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Sonic 3",
+        "cover": "cover.png",
+        "folder": "3sonic",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Hobo 7",
+        "cover": "cover.png",
+        "folder": "7hobo",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Hobo 6",
+        "cover": "cover.png",
+        "folder": "6hobo",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Hobo 5",
+        "cover": "cover.png",
+        "folder": "5hobo",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Hobo 4",
+        "cover": "cover.png",
+        "folder": "4hobo",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Hobo 3",
+        "cover": "cover.png",
+        "folder": "3hobo",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "3 Lines",
+        "cover": "cover.png",
+        "folder": "3line",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Crazy Flasher 6",
+        "cover": "cover.png",
+        "folder": "6flash",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Crazy Flasher 5",
+        "cover": "cover.png",
+        "folder": "5flash",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Crazy Flasher 4",
+        "cover": "cover.png",
+        "folder": "4flash",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Crazy Flasher 2",
+        "cover": "cover.png",
+        "folder": "2flash",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Crazy Flasher 3",
+        "cover": "cover.png",
+        "folder": "3flash",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "GTA: Advance",
+        "cover": "cover.png",
+        "folder": "advgta",
+        "tags": [
+            "Action",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "GTA 1",
+        "cover": "cover.png",
+        "folder": "gta1",
+        "tags": [
+            "Action",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "GTA 2",
+        "cover": "cover.png",
+        "folder": "gta2",
+        "tags": [
+            "Action",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Quake 3",
+        "cover": "logo.avif",
+        "folder": "quake3",
+        "tags": [
+            "Shooter"
+        ]
+    },
+    {
+        "name": "3D Space Cadet Pinball",
+        "cover": "cover.png",
+        "folder": "pinball",
+        "tags": [
+            "Sports",
+            "Action"
+        ]
+    },
+    {
+        "name": "Sonic 2",
+        "cover": "cover.svg",
+        "folder": "2sonic",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Corporation Inc",
+        "cover": "cover.png",
+        "folder": "corp",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Plants vs. Zombies",
+        "cover": "cover.png",
+        "folder": "pvz",
+        "tags": [
+            "Horror",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Pyongyang Racer",
+        "cover": "cover.png",
+        "folder": "pyong",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Ultimate Flash Sonic",
+        "cover": "cover.png",
+        "folder": "flash",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Hobo 2",
+        "cover": "cover.png",
+        "folder": "2hobo",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Hobo 1",
+        "cover": "cover.png",
+        "folder": "1hobo",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Super Auto Pets",
+        "cover": "cover.png",
+        "folder": "auto",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Sonic 1",
+        "cover": "cover.svg",
+        "folder": "sonic",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Earn to Die",
+        "cover": "cover.png",
+        "folder": "ern",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Temple of Boom",
+        "cover": "cover.png",
+        "folder": "temple",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Backrooms 2D",
+        "cover": "cover.png",
+        "folder": "2d",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Superhero Drop",
+        "cover": "superhero drop.webp",
+        "folder": "superhero",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Jake's Jingle Quest",
+        "cover": "cover.png",
+        "folder": "jake",
+        "tags": [
+            "RPG",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Bouncy Flappy",
+        "cover": "cover.png",
+        "folder": "bounce",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Real Flying Truck 3D",
+        "cover": "logo.png",
+        "folder": "trk",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Crazy Tunnel 3D",
+        "cover": "cover.png",
+        "folder": "crazy",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Two Ball 3D",
+        "cover": "cover.png",
+        "folder": "two",
+        "tags": [
+            "Sports",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Slope City",
+        "cover": "cover.png",
+        "folder": "ballslo",
+        "tags": [
+            "Platformer",
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Shapez",
+        "cover": "cover.png",
+        "folder": "shapez",
+        "tags": [
+            "Puzzle",
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Pickcrafter",
+        "cover": "cover.png",
+        "folder": "pick",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Sudoku",
+        "cover": "cover.png",
+        "folder": "sudo",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Rocket Bot Royale",
+        "cover": "cover.png",
+        "folder": "rocket",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Slope 3",
+        "cover": "cover.png",
+        "folder": "slope3",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "InfiniteCraft",
+        "cover": "cover.png",
+        "folder": "infi",
+        "tags": [
+            "Sandbox",
+            "Action"
+        ]
+    },
+    {
+        "name": "Mine Blocks",
+        "cover": "cover.png",
+        "folder": "minors",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Wubzzy's Amazing Adventure",
+        "cover": "cover.png",
+        "folder": "wubz",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bus & Subway Runner",
+        "cover": "cover.png",
+        "folder": "subway",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Drift King",
+        "cover": "cover.png",
+        "folder": "king",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Pako Highway",
+        "cover": "cover.png",
+        "folder": "pako",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Snowball.io",
+        "cover": "cover.png",
+        "folder": "snow",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Balloon Run",
+        "cover": "cover.png",
+        "folder": "bal",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Gunfest",
+        "cover": "cover.png",
+        "folder": "fest",
+        "tags": [
+            "Shooter"
+        ]
+    },
+    {
+        "name": "Run 3 Editor",
+        "cover": "cover.png",
+        "folder": "editor",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Train Surfers",
+        "cover": "cover.png",
+        "folder": "train",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Fruit Cuts 3D",
+        "cover": "cover.png",
+        "folder": "fruit",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Grand Shift Auto",
+        "cover": "cover.png",
+        "folder": "gsa",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Unfair Mario",
+        "cover": "cover.png",
+        "folder": "unfmar",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "WASM Doom",
+        "cover": "cover.png",
+        "folder": "doom-wasm",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Talking Tom Cat",
+        "cover": "logo.avif",
+        "folder": "tom2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Flappy 2048",
+        "cover": "cover.png",
+        "folder": "flap",
+        "tags": [
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "9007199254740992",
+        "cover": "cover.png",
+        "folder": "9007199254740992",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "1",
+        "cover": "cover.png",
+        "folder": "1",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Wheely 4",
+        "cover": "cover.png",
+        "folder": "whe4",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Wheely 3",
+        "cover": "cover.png",
+        "folder": "whe3",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Wheely 2",
+        "cover": "cover.png",
+        "folder": "whe2",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Wheely 1",
+        "cover": "cover.png",
+        "folder": "whe",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Glassworks",
+        "cover": "cover.png",
+        "folder": "glass",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Mutiny",
+        "cover": "cover.png",
+        "folder": "mut",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Snotput",
+        "cover": "cover.png",
+        "folder": "snot",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Headcase",
+        "cover": "cover.png",
+        "folder": "headcase",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bubble Shooter",
+        "cover": "cover.png",
+        "folder": "bub",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Skywire VIP (Extended)",
+        "cover": "cover.png",
+        "folder": "sky",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Plunger",
+        "cover": "cover.png",
+        "folder": "plu",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Gunbrick",
+        "cover": "cover.png",
+        "folder": "brick",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Nitrome Must Die",
+        "cover": "cover.png",
+        "folder": "nitme",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Robo Run",
+        "cover": "cover.png",
+        "folder": "robo",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Meteor Game",
+        "cover": "cover.png",
+        "folder": "meteor",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Skateboarding Simulator",
+        "cover": "cover.png",
+        "folder": "skate",
+        "tags": [
+            "Sports",
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "CrossNRoad",
+        "cover": "cover.png",
+        "folder": "crossnroad",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Tappy Plane",
+        "cover": "cover.png",
+        "folder": "tappyplane",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Putin on the Ritz",
+        "cover": "cover.png",
+        "folder": "ritz",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Sandboxels",
+        "cover": "cover.png",
+        "folder": "box",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Flappy Race",
+        "cover": "cover.png",
+        "folder": "flappyrace",
+        "tags": [
+            "Racing",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Adventure",
+        "cover": "cover.png",
+        "folder": "adventure",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "The Heist",
+        "cover": "cover.png",
+        "folder": "heist",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Age of War 2",
+        "cover": "cover.png",
+        "folder": "aow2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Star Clicker",
+        "cover": "cover.png",
+        "folder": "star",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Racer",
+        "cover": "cover.png",
+        "folder": "racer",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Fort@dmin",
+        "cover": "cover.png",
+        "folder": "fort",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Flappy Dino",
+        "cover": "cover.png",
+        "folder": "fld",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Connect Four",
+        "cover": "cover.png",
+        "folder": "c4",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "13 Days of Hell",
+        "cover": "cover.png",
+        "folder": "13",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Mindustry",
+        "cover": "cover.png",
+        "folder": "mind",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "House of Hazards",
+        "cover": "favicon.ico",
+        "folder": "houseofhazards",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Shape Shipper",
+        "cover": "cover.png",
+        "folder": "shape",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Rough Dino",
+        "cover": "cover.png",
+        "folder": "roughdino",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Geometry Meltdown",
+        "cover": "cover.png",
+        "folder": "geomelt",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Geometry Jump",
+        "cover": "cover.png",
+        "folder": "geojump",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Counter Strike: DS",
+        "cover": "cover.png",
+        "folder": "cds",
+        "tags": [
+            "Shooter",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Terri-Fried",
+        "cover": "cover.png",
+        "folder": "terrifried",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Geometry Dash Remastered",
+        "cover": "cover.png",
+        "folder": "geodashrm",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "The Minions: Resurrection",
+        "cover": "cover.png",
+        "folder": "minion",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Geometry Dash Sky",
+        "cover": "cover.png",
+        "folder": "geodashsky",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Drift Mania",
+        "cover": "cover.png",
+        "folder": "drift",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Driving Force 4",
+        "cover": "cover.png",
+        "folder": "driving",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Red Ball 1",
+        "cover": "cover.png",
+        "folder": "redball",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Recoil",
+        "cover": "cover.png",
+        "folder": "recoil",
+        "tags": [
+            "Shooter"
+        ]
+    },
+    {
+        "name": "Deepest Sword",
+        "cover": "logo.png",
+        "folder": "deepestsword",
+        "tags": [
+            "Puzzle",
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Tomb of The Mask",
+        "cover": "cover.png",
+        "folder": "tombofthemask",
+        "tags": [
+            "Platformer",
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Hill Climb Racing",
+        "cover": "cover.png",
+        "folder": "hillclimbracing",
+        "tags": [
+            "Racing",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Gladihoppers",
+        "cover": "cover.png",
+        "folder": "gladihoppers",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Flappy Copter",
+        "cover": "cover.png",
+        "folder": "flappycopter",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Kick That Buddy",
+        "cover": "cover.png",
+        "folder": "kickthatbuddy",
+        "tags": [
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Grand Truckismo",
+        "cover": "cover.png",
+        "folder": "grandtruckismo",
+        "tags": [
+            "Racing",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Turbo Racing 3",
+        "cover": "cover.png",
+        "folder": "turboracing3",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "The Binding of Issac",
+        "cover": "cover.png",
+        "folder": "tboi",
+        "tags": [
+            "Horror",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Gun Knight",
+        "cover": "cover.png",
+        "folder": "gunknight",
+        "tags": [
+            "Shooter",
+            "RPG"
+        ]
+    },
+    {
+        "name": "The Oregon Trail",
+        "cover": "cover.png",
+        "folder": "oregon",
+        "tags": [
+            "RPG",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Windows 98",
+        "cover": "cover.png",
+        "folder": "windows98",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Creeper Craft",
+        "cover": "cover.png",
+        "folder": "creepercraft",
+        "tags": [
+            "Horror",
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Block Zappers 3",
+        "cover": "logo.png",
+        "folder": "blockzappers",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Frogger",
+        "cover": "cover.png",
+        "folder": "frogger",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Simon",
+        "cover": "cover.png",
+        "folder": "simon",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Super Mario 63",
+        "cover": "cover.png",
+        "folder": "mario63",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bike Champ 2",
+        "cover": "logo.jpg",
+        "folder": "bikechamp2",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bike Champ",
+        "cover": "logo.png",
+        "folder": "bikechamp",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Gloom",
+        "cover": "cover.png",
+        "folder": "gloom",
+        "tags": [
+            "Horror",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Copter",
+        "cover": "cover.png",
+        "folder": "copter",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Minesweeper",
+        "cover": "cover.png",
+        "folder": "minesweeper",
+        "tags": [
+            "Puzzle",
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "POOM",
+        "cover": "cover.png",
+        "folder": "poom",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Solitaire",
+        "cover": "cover.png",
+        "folder": "solitaire",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Spank the Monkey",
+        "cover": "cover.png",
+        "folder": "spankthemonkey",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Pool",
+        "cover": "cover.png",
+        "folder": "pool",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Yohoho.io",
+        "cover": "cover.png",
+        "folder": "yohoho",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Tube Jumpers",
+        "cover": "cover.png",
+        "folder": "tube-jumpers",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Hill Climb Racing 2",
+        "cover": "cover.png",
+        "folder": "hillclimbracing2",
+        "tags": [
+            "Racing",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "DOOM",
+        "cover": "logo.png",
+        "folder": "doom",
+        "tags": [
+            "Shooter"
+        ]
+    },
+    {
+        "name": "Awesome Tanks",
+        "cover": "cover.png",
+        "folder": "awesometanks",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Pong",
+        "cover": "cover.png",
+        "folder": "pong",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "A Dance of Fire & Ice",
+        "cover": "splash.png",
+        "folder": "adofai",
+        "tags": [
+            "Rhythm",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Friday Night Funkin",
+        "cover": "favicon.png",
+        "folder": "fridaynightfunkin",
+        "tags": [
+            "Rhythm"
+        ]
+    },
+    {
+        "name": "Worlds Hardest Game",
+        "cover": "icon.png",
+        "folder": "worldshardestgame",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Celeste (PICO-8)",
+        "cover": "icon.png",
+        "folder": "celeste",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Mario",
+        "cover": "icon.png",
+        "folder": "mario",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "60s Burger Run",
+        "cover": "icon.png",
+        "folder": "60sburgerrun",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Cluster Rush",
+        "cover": "icon.jpg",
+        "folder": "cluster-rush",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Vex 3",
+        "cover": "icon.png",
+        "folder": "vex3",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Adventure Capitalist",
+        "cover": "logo.webp",
+        "folder": "adventure-capitalist",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Bloons Tower Defense 3",
+        "cover": "icon.png",
+        "folder": "btd3",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Avalanche",
+        "cover": "icon.png",
+        "folder": "avalanche",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Slope",
+        "cover": "slope4.jpeg",
+        "folder": "slope",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Cell Machine",
+        "cover": "img/icon.png",
+        "folder": "cell-machine",
+        "tags": [
+            "Puzzle",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Run 2",
+        "cover": "icon.jpg",
+        "folder": "run2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Vex 5",
+        "cover": "icon.png",
+        "folder": "vex5",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Vex 4",
+        "cover": "vex4.png",
+        "folder": "vex4",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Vex 2",
+        "cover": "icon.png",
+        "folder": "vex2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Crossy Road",
+        "cover": "chicken.png",
+        "folder": "crossyroad",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Wall Smash",
+        "cover": "icon.png",
+        "folder": "wallsmash",
+        "tags": [
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Death Run 3D",
+        "cover": "img/death.png",
+        "folder": "death-run-3d",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Gun Mayhem 2",
+        "cover": "icon.png",
+        "folder": "gunmayhem2",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "CircloO",
+        "cover": "icon.png",
+        "folder": "circloo",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Vex",
+        "cover": "icon.png",
+        "folder": "vex",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Stack",
+        "cover": "icon.png",
+        "folder": "stack",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "xx142-b2.exe",
+        "cover": "icon.png",
+        "folder": "xx142-b2.exe",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "paper.io",
+        "cover": "icon.png",
+        "folder": "paperio",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Chibi Knight",
+        "cover": "icon.png",
+        "folder": "chibiknight",
+        "tags": [
+            "RPG",
+            "Flash"
+        ]
+    },
+    {
+        "name": "1v1.lol",
+        "cover": "splash.png",
+        "folder": "1v1lol",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Dino",
+        "cover": "icon.png",
+        "folder": "dino",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Tetris",
+        "cover": "favico.ico",
+        "folder": "tetris",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Geometry Dash (Scratch)",
+        "cover": "icon.png",
+        "folder": "geometrydash",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Sand Game",
+        "cover": "icon.png",
+        "folder": "sand",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Dante",
+        "cover": "icon.png",
+        "folder": "dante",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Wordle",
+        "cover": "icon.png",
+        "folder": "wordle",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Offline Paradise",
+        "cover": "icon.png",
+        "folder": "offlineparadise",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "2048",
+        "cover": "icon.png",
+        "folder": "2048",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Doodle Jump",
+        "cover": "icon.png",
+        "folder": "doodlejump",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Weave Silk",
+        "cover": "icon.png",
+        "folder": "weavesilk",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Super Meat Boy",
+        "cover": "icon.png",
+        "folder": "supermeatboy",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Vex 6",
+        "cover": "icon.png",
+        "folder": "vex6",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "WebGL Fluid Sim",
+        "cover": "icon.png",
+        "folder": "fluidsim",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Basketball Stars",
+        "cover": "icon.png",
+        "folder": "basketball-stars",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "osu! (Scratch)",
+        "cover": "icon.png",
+        "folder": "osu",
+        "tags": [
+            "Rhythm"
+        ]
+    },
+    {
+        "name": "Cookie Clicker",
+        "cover": "img/perfectCookie.png",
+        "folder": "cookieclicker",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Superhot",
+        "cover": "icon.png",
+        "folder": "superhot",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Super Mario 64",
+        "cover": "icon.png",
+        "folder": "supermario64",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Gun Mayhem Redux",
+        "cover": "icon.png",
+        "folder": "gunmayhemredux",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "I Wanna Be Thy Copy",
+        "cover": "icon.png",
+        "folder": "iwbtc",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "HexGL",
+        "cover": "icon_128.png",
+        "folder": "hexgl",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Champion Island",
+        "cover": "icon.png",
+        "folder": "championisland",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Learn to Fly",
+        "cover": "icon.png",
+        "folder": "learntofly",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Wordle Bot",
+        "cover": "icon.png",
+        "folder": "wordlebot",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Cut The Rope",
+        "cover": "icon.png",
+        "folder": "cuttherope",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Chess",
+        "cover": "icon.png",
+        "folder": "chess",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Flappy Bird",
+        "cover": "icon.png",
+        "folder": "flappybird",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Lows Adventures 2",
+        "cover": "icon.png",
+        "folder": "lowsadventures2",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Drift Boss",
+        "cover": "icon.png",
+        "folder": "drift-boss",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Fireboy & Watergirl 1",
+        "cover": "icon.png",
+        "folder": "fireboywatergirl",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Gun Mayhem",
+        "cover": "icon.png",
+        "folder": "gunmayhem",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Duck Life 4",
+        "cover": "icon.png",
+        "folder": "ducklife4",
+        "tags": [
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Achievement Unlocked",
+        "cover": "icon.png",
+        "folder": "achieveunlocked",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Achievement Unlocked 2",
+        "cover": "icon.png",
+        "folder": "achieveunlocked2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "This Is The Only Level",
+        "cover": "logo.png",
+        "folder": "thisistheonlylevel",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "This Is The Only Level 2",
+        "cover": "icon.png",
+        "folder": "thisistheonlylevel2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bitlife",
+        "cover": "bitlife.png",
+        "folder": "bitlife",
+        "tags": [
+            "Puzzle",
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Duck Life 1",
+        "cover": "ducklife1.png",
+        "folder": "ducklife1",
+        "tags": [
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Duck Life 2",
+        "cover": "ducklife2.png",
+        "folder": "ducklife2",
+        "tags": [
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Duck Life 3",
+        "cover": "ducklife3.png",
+        "folder": "ducklife3",
+        "tags": [
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "OvO",
+        "cover": "ovo3.png",
+        "folder": "ovo",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "There Is No Game",
+        "cover": "icon-256.png",
+        "folder": "thereisnogame",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Universal Paperclips",
+        "cover": "universal-paperclips.png",
+        "folder": "universal-paperclips",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Learn to Fly 2",
+        "cover": "logo.jpg",
+        "folder": "learntofly2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Worlds Hardest Game 2",
+        "cover": "the-worlds-hardest-game-2.jpg",
+        "folder": "worldhardestgame2",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Vex 7",
+        "cover": "icon.jpeg",
+        "folder": "vex7",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Slope Ball",
+        "cover": "icon.jpg",
+        "folder": "slope-ball",
+        "tags": [
+            "Sports",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Slope 2",
+        "cover": "slope-2-logo.png",
+        "folder": "slope2",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Learn to Fly Idle",
+        "cover": "icon.jpg",
+        "folder": "learntoflyidle",
+        "tags": [
+            "Platformer",
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Red Ball 4",
+        "cover": "redball4.webp",
+        "folder": "redball4",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Red Ball 4 Vol 3",
+        "cover": "redball4vol3.webp",
+        "folder": "redball4vol3",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Red Ball 4 Vol 2",
+        "cover": "redball4vol2.webp",
+        "folder": "redball4vol2",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Red Ball 3",
+        "cover": "redball3.png",
+        "folder": "redball3",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Snake",
+        "cover": "snake.png",
+        "folder": "snake",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Pacman",
+        "cover": "icon.png",
+        "folder": "pacman",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Color Switch",
+        "cover": "colorswitch.png",
+        "folder": "colorswitch",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Halloween 2016",
+        "cover": "logo.png",
+        "folder": "halloween2016",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Game Maker Doodle",
+        "cover": "images.jpeg",
+        "folder": "gamemaker",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "The Impossible Game",
+        "cover": "image.jpg",
+        "folder": "theimpossiblegame",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Freezeria",
+        "cover": "images.jpeg",
+        "folder": "papasfreezeria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Pizzeria",
+        "cover": "images.jpeg",
+        "folder": "papaspizzeria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Idle Breakout",
+        "cover": "image.png",
+        "folder": "idlebreakout",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Stickman Hook",
+        "cover": "icon.jpg",
+        "folder": "stickman-hook",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Drift Hunters",
+        "cover": "icon.png",
+        "folder": "drifthunters",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Rocket League",
+        "cover": "splash.webp",
+        "folder": "rocketleague",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Little Alchemy",
+        "cover": "images/192-alpha.png",
+        "folder": "littlealchemy",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Retro Bowl",
+        "cover": "img/icon.jpg",
+        "folder": "retrobowl",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Tunnel Rush",
+        "cover": "tunnel.jpg",
+        "folder": "tunnelrush",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Moto X3M",
+        "cover": "splash.jpg",
+        "folder": "motox3m",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Moto X3M Winter",
+        "cover": "download.jpeg",
+        "folder": "motox3m-winter",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Moto X3M Pool Party",
+        "cover": "splash.jpg",
+        "folder": "motox3m-pool",
+        "tags": [
+            "Racing",
+            "Sports"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's",
+        "cover": "splash.jpg",
+        "folder": "fnaf",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Burrito Bison",
+        "cover": "Build/logo.png",
+        "folder": "burritobison",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Cut The Rope Holday",
+        "cover": "Holiday_Gift.webp",
+        "folder": "cuttherope-holiday",
+        "tags": [
+            "Puzzle"
+        ]
+    },
+    {
+        "name": "Helix Jump",
+        "cover": "gameIcon.png",
+        "folder": "helixjump",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Clicker Heroes",
+        "cover": "clicker-heroes.png",
+        "folder": "clickerheroes",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Jetpack Joyride",
+        "cover": "logo.jpeg",
+        "folder": "jetpackjoyride",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Fruit Ninja",
+        "cover": "FruitNinjaTeaser.jpg",
+        "folder": "fruitninja",
+        "tags": [
+            "Fighting",
+            "Action"
+        ]
+    },
+    {
+        "name": "Tron",
+        "cover": "icon.png",
+        "folder": "tron",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Thirty Dollar Website",
+        "cover": "assets/🗿.png",
+        "folder": "thirtydollarwebsite",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "n-gon",
+        "cover": "favicon.ico",
+        "folder": "ngon",
+        "tags": [
+            "Shooter"
+        ]
+    },
+    {
+        "name": "Subway Surfers",
+        "cover": "NewYorkIcon.png",
+        "folder": "subway-surfers-ny",
+        "tags": [
+            "Sports",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Madalin Cars",
+        "cover": "icon.png",
+        "folder": "madalincars",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Run 3",
+        "cover": "icon.jpeg",
+        "folder": "run3",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Run",
+        "cover": "icon.jpeg",
+        "folder": "run",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Super Smash Flash",
+        "cover": "ssf.jpg",
+        "folder": "supersmashflash",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Stickman Climb",
+        "cover": "icon.avif",
+        "folder": "stickmanclimb",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Getaway Shooter",
+        "cover": "Untitled.jpeg",
+        "folder": "getawayshooter",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Riddle School",
+        "cover": "RiddleSchool2.png",
+        "folder": "riddleschool",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Riddle School 2",
+        "cover": "icon.png",
+        "folder": "riddleschool2",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Riddle School 3",
+        "cover": "riddle-school-3.webp",
+        "folder": "riddleschool3",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Riddle School 4",
+        "cover": "Untitled.jpeg",
+        "folder": "riddleschool4",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Riddle School 5",
+        "cover": "Untitled.jpeg",
+        "folder": "riddleschool5",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Riddle Transfer",
+        "cover": "Untitled.jpeg",
+        "folder": "riddleschooltransfer",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Riddle Transfer 2",
+        "cover": "aUntitled.jpeg",
+        "folder": "riddleschooltransfer2",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Zombocalypse",
+        "cover": "zombocalypse-2.webp",
+        "folder": "zombocalypse",
+        "tags": [
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Burgeria",
+        "cover": "images.jpeg",
+        "folder": "papasburgeria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Duck Life 5",
+        "cover": "ducklife5.png",
+        "folder": "ducklife5",
+        "tags": [
+            "Puzzle",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Duck Life 6",
+        "cover": "ducklife5.png",
+        "folder": "ducklife6",
+        "tags": [
+            "Puzzle",
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "webretro",
+        "cover": "assets/icons/icon204.png",
+        "folder": "webretro",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "osu!mania (Scratch)",
+        "cover": "mania.jpg",
+        "folder": "osumania",
+        "tags": [
+            "Rhythm"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's 2",
+        "cover": "project/splash.webp",
+        "folder": "fnaf2",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's 3",
+        "cover": "project/splash.webp",
+        "folder": "fnaf3",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's 4",
+        "cover": "project/splash.webp",
+        "folder": "fnaf4",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Temple Run 2",
+        "cover": "img/icons/icon-128x128.png",
+        "folder": "templerun2",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Happy Wheels",
+        "cover": "Untitled.jpeg",
+        "folder": "happywheels",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Fireboy & Watergirl 2",
+        "cover": "Untitled.jpeg",
+        "folder": "fireboywatergirl2",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Fireboy & Watergirl 3",
+        "cover": "icon.png",
+        "folder": "fireboywatergirl3",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Fireboy & Watergirl 4",
+        "cover": "300.jpg",
+        "folder": "fireboywatergirl4",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Rise Higher",
+        "cover": "media/graphics/promo/Icons/128x128.png",
+        "folder": "risehigher",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Hextris",
+        "cover": "images/icons/apple-touch-152.png",
+        "folder": "hextris",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Sprinter",
+        "cover": "icon.jpeg",
+        "folder": "sprinter",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Amazing Rope Police",
+        "cover": "splash.jpeg",
+        "folder": "amazing-rope-police",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Geometry Rash",
+        "cover": "icon-114.png",
+        "folder": "geometryrash",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Bloons Tower Defense",
+        "cover": "logo.webp",
+        "folder": "btd",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bloons Tower Defense 2",
+        "cover": "logo.webp",
+        "folder": "btd2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bloons Tower Defense 4",
+        "cover": "logo.jpg",
+        "folder": "btd4",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bloons Tower Defense 6 (Scratch)",
+        "cover": "uwu.png",
+        "folder": "btd6",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Bloons Tower Defense 5",
+        "cover": "wogo.png",
+        "folder": "btd5",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Last Horizon",
+        "cover": "wogo owo.jpg",
+        "folder": "lasthorizon",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "1 on 1 Soccer",
+        "cover": "logo.jpg",
+        "folder": "1on1soccer",
+        "tags": [
+            "Sports",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Among Us",
+        "cover": "amgojs]_.png",
+        "folder": "amongus",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Among Us (better)",
+        "cover": "amgojs]_.png",
+        "folder": "amongusnew",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Bad Piggies",
+        "cover": "badpiggies.png",
+        "folder": "badpiggies",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Sandtrix",
+        "cover": "assets/sprites/appicon.png",
+        "folder": "sandtrix",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Blood Tournament",
+        "cover": "blood-tournament.jpg",
+        "folder": "bloodtournament",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Gold Digger FRVR",
+        "cover": "images.jpeg",
+        "folder": "golddiggerfrvr",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Retro Bowl College",
+        "cover": "unnamed.png",
+        "folder": "retrobowlcollege",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "We Become What We Behold",
+        "cover": "wbwwb.webp",
+        "folder": "wbwwb",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Nut Simulator",
+        "cover": "images/icon.png",
+        "folder": "nutsim",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Super Smash Bros",
+        "cover": "logo.jpg",
+        "folder": "supersmashbros",
+        "tags": [
+            "Fighting",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Skibidi 1 v 100",
+        "cover": "logo.png",
+        "folder": "skibiditoilet",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Drive Mad",
+        "cover": "icons/icon-128.png",
+        "folder": "drivemad",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Rooftop Snipers",
+        "cover": "logo.png",
+        "folder": "rooftopsnipers",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Funny Shooter",
+        "cover": "icon.jpeg",
+        "folder": "funnyshooter",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Monkey Mart",
+        "cover": "unnamed.png",
+        "folder": "monkeymart",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Factory Balls",
+        "cover": "fac.png",
+        "folder": "factoryballs",
+        "tags": [
+            "Sandbox",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Factory Balls Forever",
+        "cover": "fac.png",
+        "folder": "factoryballsforever",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Funny Shooter 2",
+        "cover": "894abba63a6b23fed823f404831f444f.jpeg",
+        "folder": "funnyshooter2",
+        "tags": [
+            "Shooter"
+        ]
+    },
+    {
+        "name": "Bad Time Simulator",
+        "cover": "icon-114.png",
+        "folder": "badtimesimulator",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Commodore 64 Clicker",
+        "cover": "test.jpg",
+        "folder": "commodoreclicker",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Stickman Boost",
+        "cover": "base/img1.jpg",
+        "folder": "stickmanboost",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Stickman Golf",
+        "cover": "gold.png",
+        "folder": "stickmangolf",
+        "tags": [
+            "Sports",
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Basket Bros",
+        "cover": "thumb.jpg",
+        "folder": "basketbros",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "justfall.lol",
+        "cover": "unnamed.png",
+        "folder": "justfalllol",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Doge Miner",
+        "cover": "img/dogeminer_300x300.png",
+        "folder": "dogeminer",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Soccer Random",
+        "cover": "test.png",
+        "folder": "soccerrandom",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Basket Random",
+        "cover": "test.png",
+        "folder": "basketrandom",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Boxing Random",
+        "cover": "512x512.jpg",
+        "folder": "boxingrandom",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Funny Mad Racing",
+        "cover": "logo.webp",
+        "folder": "funnymadracing",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "hole.io",
+        "cover": "feature800x470.png",
+        "folder": "holeio",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Time Shooter",
+        "cover": "logo.png",
+        "folder": "timeshooter1",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Time Shooter 2",
+        "cover": "ts2.jpg",
+        "folder": "timeshooter2",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Time Shooter 3",
+        "cover": "logo.png",
+        "folder": "timeshooter3",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Townscaper",
+        "cover": "icon.png",
+        "folder": "townscaper",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Bad Ice Cream",
+        "cover": "bad-ice-cream.png",
+        "folder": "badicecream",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Bad Ice Cream 2",
+        "cover": "bad-ice-cream-2.png",
+        "folder": "badicecream2",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Bad Ice Cream 3",
+        "cover": "bad-ice-cream-3.png",
+        "folder": "badicecream3",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Bob the Robber 2",
+        "cover": "logo.avif",
+        "folder": "bobtherobber2",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Boxing Physics 2",
+        "cover": "icon.png",
+        "folder": "boxingphysics2",
+        "tags": [
+            "Sports",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Burger and Frights",
+        "cover": "icon.png",
+        "folder": "burgerandfrights",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Flippy Fish",
+        "cover": "icon.png",
+        "folder": "flippyfish",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Knife Hit",
+        "cover": "icon.png",
+        "folder": "knifehit",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Lazy Jump 3D",
+        "cover": "icon.png",
+        "folder": "lazyjump3d",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Moto X3M Spooky",
+        "cover": "icon.png",
+        "folder": "motox3m-spooky",
+        "tags": [
+            "Horror",
+            "Racing"
+        ]
+    },
+    {
+        "name": "Rooftop Snipers 2",
+        "cover": "icon.png",
+        "folder": "rooftopsnipers2",
+        "tags": [
+            "Shooter",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Skibidi Toilet Attack",
+        "cover": "logo.png",
+        "folder": "skibiditoiletattack",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Tiny Fishing",
+        "cover": "tiny-fishing.png",
+        "folder": "tinyfishing",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "TU-95",
+        "cover": "tu-95.webp",
+        "folder": "tu95",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "TU-46",
+        "cover": "tu-46.webp",
+        "folder": "tu46",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Russian Car Driver",
+        "cover": "russian-car-driver.webp",
+        "folder": "russiancardriver",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Legend of Zelda - Ocarina of Time",
+        "cover": "oc.jpg",
+        "folder": "ocarinaoftime",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Metroid: Zero Mission",
+        "cover": "zero.jpeg",
+        "folder": "metroidzeromission",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Guilty Gear",
+        "cover": "ggx.jpg",
+        "folder": "guiltygear",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "A Dark Room",
+        "cover": "favicon.ico",
+        "folder": "adarkroom",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Fancy Pants Adventures",
+        "cover": "fpa.webp",
+        "folder": "fancypantsadventures",
+        "tags": [
+            "Platformer",
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Fancy Pants Adventures 2",
+        "cover": "fpa2.avif",
+        "folder": "fancypantsadventures2",
+        "tags": [
+            "Platformer",
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Line Rider",
+        "cover": "boosh.png",
+        "folder": "linerider",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Funny Ball Game",
+        "cover": "ball.jpg",
+        "folder": "funnyballgame",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Henry Stickmin - Stealing the Diamond",
+        "cover": "diamante.avif",
+        "folder": "stealingthediamond",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Henry Stickmin - Breaking the Bank",
+        "cover": "balling.avif",
+        "folder": "breakingthebank",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Henry Stickmin - Escaping the Prison",
+        "cover": "pwison.avif",
+        "folder": "escapingtheprison",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Henry Stickmin - Fleeing the Complex",
+        "cover": "flee.jpg",
+        "folder": "fleeingthecomplex",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Henry Stickmin - Infiltrating the Airship",
+        "cover": "air.avif",
+        "folder": "infiltratingtheairship",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Pandemic",
+        "cover": "sddefault.jpg",
+        "folder": "pandemic",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Pandemic 2",
+        "cover": "pan2.webp",
+        "folder": "pandemic2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Age of War",
+        "cover": "warofage.jpg",
+        "folder": "ageofwar",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Soundboard",
+        "cover": "bleep.png",
+        "folder": "soundboard",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "The Impossible Quiz",
+        "cover": "tiq.avif",
+        "folder": "theimpossiblequiz",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "2D Rocket League",
+        "cover": "unnamed.png",
+        "folder": "2drocketleague",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Pizza Tower",
+        "cover": "favicon.png",
+        "folder": "pizza-tower",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Monster Tracks",
+        "cover": "webapp/cover.jpg",
+        "folder": "monstertracks",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Battle Simulator",
+        "cover": "unnamed.png",
+        "folder": "tabs",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "CSGO Case Clicker",
+        "cover": "images/case1.png",
+        "folder": "csgoclicker",
+        "tags": [
+            "Shooter",
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "The Final Earth 2",
+        "cover": "icons/favicon.png",
+        "folder": "thefinalearth2",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Baldi's Basics",
+        "cover": "splash.png",
+        "folder": "baldis-basics",
+        "tags": [
+            "Horror",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Cubefield",
+        "cover": "assets/unnamed.png",
+        "folder": "cubefield",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Bit Planes",
+        "cover": "bitplanes.png",
+        "folder": "bit-planes",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Snow Rider 3D",
+        "cover": "snow.png",
+        "folder": "snowrider3d",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Dadish",
+        "cover": "favicon.png",
+        "folder": "dadish",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Dadish 2",
+        "cover": "favicon.png",
+        "folder": "dadish2",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Dadish 3",
+        "cover": "splash.png",
+        "folder": "dadish3",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Watermelon Game",
+        "cover": "assets/sprites/tittle.png",
+        "folder": "watermelongame",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Crimson Fantasia",
+        "cover": "14qAOu.png",
+        "folder": "crimsonfantasia",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Geometry Dash Lite",
+        "cover": "logo.png",
+        "folder": "gdlite",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Idle Research",
+        "cover": "cover-1660205761867.png",
+        "folder": "idleresearch",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "10 Minutes Till Dawn",
+        "cover": "splash.png",
+        "folder": "10minutestilldawn",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Papas Donuteria",
+        "cover": "papasdonuteria.png",
+        "folder": "papasdonuteria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Pancakeria",
+        "cover": "logo.avif",
+        "folder": "papaspancakeria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Scooperia",
+        "cover": "logo.avif",
+        "folder": "papasscooperia",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Tacomia",
+        "cover": "logo.avif",
+        "folder": "papastacomia",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Territorial.io",
+        "cover": "territorialio.png",
+        "folder": "territorialio",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Theme Hotel",
+        "cover": "themehotel.png",
+        "folder": "themehotel",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Thumb Fighter",
+        "cover": "thumbfighter.png",
+        "folder": "thumbfighter",
+        "tags": [
+            "Fighting"
+        ]
+    },
+    {
+        "name": "The Enchanted Cave 2",
+        "cover": "icon.png",
+        "folder": "enchantedcave2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Animal Crossing Wild World",
+        "cover": "animalcrossingwildworld.png",
+        "folder": "animalcrossingwildworld",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Banjo Kazooie",
+        "cover": "banjokazooie.png",
+        "folder": "banjokazooie",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Donkey Kong 64",
+        "cover": "donkeykong64.png",
+        "folder": "donkeykong64",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Doom 64",
+        "cover": "doom64.png",
+        "folder": "doom64",
+        "tags": [
+            "Shooter",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Goldeneye 007",
+        "cover": "goldeneye007.png",
+        "folder": "goldeneye",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Majora's Mask",
+        "cover": "majorasmask.png",
+        "folder": "majorasmask",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Kart DS",
+        "cover": "mariokartds.png",
+        "folder": "mariokartds",
+        "tags": [
+            "Racing",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Party",
+        "cover": "marioparty.png",
+        "folder": "marioparty",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Party 2",
+        "cover": "logo.avif",
+        "folder": "marioparty2",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Party 3",
+        "cover": "marioparty3.png",
+        "folder": "marioparty3",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Party DS",
+        "cover": "mariopartyds.png",
+        "folder": "mariopartyds",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Nintendogs",
+        "cover": "nintendogs.png",
+        "folder": "nintendogs",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Papas Bakeria",
+        "cover": "papasbakeria.png",
+        "folder": "papasbakeria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Cheeseria",
+        "cover": "papascheeseria.png",
+        "folder": "papascheeseria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Pastaria",
+        "cover": "papaspastaria.png",
+        "folder": "papaspastaria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Sushiria",
+        "cover": "papassushiria.png",
+        "folder": "papassushiria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Papas Wingeria",
+        "cover": "logo.avif",
+        "folder": "papaswingeria",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Paper Mario",
+        "cover": "papermario.png",
+        "folder": "papermario",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Star Fox 64",
+        "cover": "starfox64.png",
+        "folder": "starfox64",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Mario 64 DS",
+        "cover": "supermario64ds.png",
+        "folder": "supermario64ds",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "state.io",
+        "cover": "icon.webp",
+        "folder": "stateio",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Draw Climber",
+        "cover": "assets/gameLogo.png",
+        "folder": "drawclimber",
+        "tags": [
+            "Platformer"
+        ]
+    },
+    {
+        "name": "Polytrack",
+        "cover": "logo.jpg",
+        "folder": "polytrack",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Abuda The Alien",
+        "cover": "placeholder.png",
+        "folder": "abudathealien",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Advance Wars",
+        "cover": "placeholder.png",
+        "folder": "advancewars",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Advance Wars 2",
+        "cover": "placeholder.png",
+        "folder": "advancewars2",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Advance Wars: Days of Ruin",
+        "cover": "placeholder.png",
+        "folder": "advancewarsdayofruin",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Adventure Time: Hey Ice King",
+        "cover": "placeholder.png",
+        "folder": "adventuretime",
+        "tags": [
+            "Action",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Altered Beast",
+        "cover": "placeholder.png",
+        "folder": "alteredbeast",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Amorphous",
+        "cover": "placeholder.png",
+        "folder": "amorphous",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Aquapark Slides",
+        "cover": "splash.png",
+        "folder": "aquaparkslides",
+        "tags": [
+            "Puzzle",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Banjo Pilot",
+        "cover": "banjopilot-sq-1643391580626.jpg",
+        "folder": "banjopilot",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Banjo Tooie",
+        "cover": "banjo-tooie_7htk.128.webp",
+        "folder": "banjotooie",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Baseball",
+        "cover": "CTA.png",
+        "folder": "baseball",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Battle Beavers",
+        "cover": "battlebeavers.jpeg",
+        "folder": "battlebeavers",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Battleships",
+        "cover": "placeholder.png",
+        "folder": "battleships",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Battletoads",
+        "cover": "placeholder.png",
+        "folder": "battletoads",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Big Red Button",
+        "cover": "placeholder.png",
+        "folder": "bigredbutton",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Blocky",
+        "cover": "placeholder.png",
+        "folder": "blocky",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Bloxorz",
+        "cover": "placeholder.png",
+        "folder": "bloxors",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Bomberman",
+        "cover": "placeholder.png",
+        "folder": "bomberman",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario and Luigi: Bowser's Inside Story",
+        "cover": "placeholder.png",
+        "folder": "bowsersinsidestory",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Bubble Tanks 2",
+        "cover": "placeholder.png",
+        "folder": "bubbletanks2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Canopy",
+        "cover": "placeholder.png",
+        "folder": "canopy",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Cars 2",
+        "cover": "placeholder.png",
+        "folder": "cars2",
+        "tags": [
+            "Racing",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Castlevania",
+        "cover": "placeholder.png",
+        "folder": "castlevania",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Castlevania: Aria of Sorrow",
+        "cover": "placeholder.png",
+        "folder": "castlevaniaariaofsorrow",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Castlevania: Dawn of Sorrow",
+        "cover": "placeholder.png",
+        "folder": "castlevaniadawnofsorrow",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Castlevania III",
+        "cover": "placeholder.png",
+        "folder": "castlevaniaiii",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Castlevania: Order of Ecclesia",
+        "cover": "placeholder.png",
+        "folder": "castlevaniaorderofecclesia",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Cave Chaos",
+        "cover": "placeholder.png",
+        "folder": "cavechaos",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "changetype",
+        "cover": "placeholder.png",
+        "folder": "changetype",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Cheese Dreams",
+        "cover": "placeholder.png",
+        "folder": "cheesedreams",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Chisel",
+        "cover": "placeholder.png",
+        "folder": "chisel",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Chisel 2",
+        "cover": "placeholder.png",
+        "folder": "chisel2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Choose Your Weapon",
+        "cover": "placeholder.png",
+        "folder": "chooseyourweapon",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Choose Your Weapon 2",
+        "cover": "placeholder.png",
+        "folder": "chooseyourweapon2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Choose Your Weapon 3",
+        "cover": "placeholder.png",
+        "folder": "chooseyourweapon3",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Chrono Trigger",
+        "cover": "placeholder.png",
+        "folder": "chronotrigger",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Comix Zone",
+        "cover": "placeholder.png",
+        "folder": "comixzone",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Contra",
+        "cover": "placeholder.png",
+        "folder": "contra",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Contra III",
+        "cover": "placeholder.png",
+        "folder": "contraiii",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Control Craft 2",
+        "cover": "placeholder.png",
+        "folder": "controlcraft2",
+        "tags": [
+            "Sandbox",
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Crush The Castle",
+        "cover": "placeholder.png",
+        "folder": "crushthecastle",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Crush The Castle 2",
+        "cover": "placeholder.png",
+        "folder": "crushthecastle2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Daggerfall",
+        "cover": "placeholder.png",
+        "folder": "daggerfall",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Dragon Ball Z: Supersonic Warriors",
+        "cover": "placeholder.png",
+        "folder": "dbzsupersonicwarriors",
+        "tags": [
+            "Sports",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Defend the Tank",
+        "cover": "landscape.jpg",
+        "folder": "defendthetank",
+        "tags": [
+            "Action"
+        ]
+    },
+    {
+        "name": "Diddy Kong Racing",
+        "cover": "placeholder.png",
+        "folder": "diddykongracing",
+        "tags": [
+            "Racing",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Ditto",
+        "cover": "placeholder.png",
+        "folder": "ditto",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Doge Miner 2",
+        "cover": "dogeloader.svg",
+        "folder": "dogeminer2",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Donkey Kong Country",
+        "cover": "placeholder.png",
+        "folder": "donkeykongcountry",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Donkey Kong Country 2",
+        "cover": "placeholder.png",
+        "folder": "donkeykongcountry2",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Donkey Kong Country 3",
+        "cover": "placeholder.png",
+        "folder": "donkeykongcountry3",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Donkey Kong Land",
+        "cover": "placeholder.png",
+        "folder": "donkeykongland",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Doodle Defender",
+        "cover": "placeholder.png",
+        "folder": "doodledefender",
+        "tags": [
+            "Platformer",
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Doom2",
+        "cover": "placeholder.png",
+        "folder": "doom2",
+        "tags": [
+            "Shooter",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Dragon Boy 2",
+        "cover": "placeholder.png",
+        "folder": "dragonboy2",
+        "tags": [
+            "RPG",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Drill Dozer",
+        "cover": "placeholder.png",
+        "folder": "drilldozer",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Dr Mario",
+        "cover": "placeholder.png",
+        "folder": "drmario",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Duck Life 7",
+        "cover": "logo.png",
+        "folder": "ducklifebattle",
+        "tags": [
+            "Puzzle",
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "DuckTales",
+        "cover": "placeholder.png",
+        "folder": "ducktales",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Duke Nukem 64",
+        "cover": "placeholder.png",
+        "folder": "dukenukem64",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Duke Nukem Advance",
+        "cover": "placeholder.png",
+        "folder": "dukenukemadvance",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Earthbound",
+        "cover": "placeholder.png",
+        "folder": "earthbound",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Ecco the Dolphin",
+        "cover": "placeholder.png",
+        "folder": "eccothedolphin",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Electric Box",
+        "cover": "placeholder.png",
+        "folder": "electricbox",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Electric Man 2",
+        "cover": "placeholder.png",
+        "folder": "electricman2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Epic Battle Fantasy",
+        "cover": "placeholder.png",
+        "folder": "epicbattlefantasy",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Epic Battle Fantasy 2",
+        "cover": "placeholder.png",
+        "folder": "epicbattlefantasy2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Epic Battle Fantasy 3",
+        "cover": "placeholder.png",
+        "folder": "epicbattlefantasy3",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Excitebike 64",
+        "cover": "placeholder.png",
+        "folder": "excitebike64",
+        "tags": [
+            "Sports",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Extreme Run 3D",
+        "cover": "logo.png",
+        "folder": "extremerun",
+        "tags": [
+            "Platformer",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Fallout",
+        "cover": "placeholder.png",
+        "folder": "fallout",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Feed Me",
+        "cover": "placeholder.png",
+        "folder": "feedme",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Fire Fantasy: Tactics Advance",
+        "cover": "placeholder.png",
+        "folder": "finalfantasytacticsadvance",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Final Fantasy VI",
+        "cover": "placeholder.png",
+        "folder": "finalfantasyvi",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Final Ninja",
+        "cover": "placeholder.png",
+        "folder": "finalninja",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Fire Emblem",
+        "cover": "placeholder.png",
+        "folder": "fireemblem",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Flood Runner 2",
+        "cover": "placeholder.png",
+        "folder": "floodrunner2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Flood Runner 3",
+        "cover": "placeholder.png",
+        "folder": "floodrunner3",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's Pizzeria Simulator",
+        "cover": "favicon.ico",
+        "folder": "fnaf-ps",
+        "tags": [
+            "Horror",
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's Sister Location",
+        "cover": "logo.png",
+        "folder": "fnaf-sl",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's UCN",
+        "cover": "logo.avif",
+        "folder": "fnaf-ucn",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's 4 Halloween",
+        "cover": "logo.avif",
+        "folder": "fnaf4-halloween",
+        "tags": [
+            "Horror"
+        ]
+    },
+    {
+        "name": "Five Nights at Freddy's World",
+        "cover": "favicon.ico",
+        "folder": "fnafworld",
+        "tags": [
+            "Horror",
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Frostbite",
+        "cover": "placeholder.png",
+        "folder": "frostbite",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Frostbite 2",
+        "cover": "placeholder.png",
+        "folder": "frostbite2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "F-Zero",
+        "cover": "placeholder.png",
+        "folder": "fzero",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "F-Zero X",
+        "cover": "placeholder.png",
+        "folder": "fzerox",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Garfield Gets Real",
+        "cover": "placeholder.png",
+        "folder": "garfieldgetsreal",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Gex 64",
+        "cover": "placeholder.png",
+        "folder": "gex64",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Go Ball",
+        "cover": "game.jpg",
+        "folder": "goball",
+        "tags": [
+            "Sports"
+        ]
+    },
+    {
+        "name": "Golden Axe",
+        "cover": "placeholder.png",
+        "folder": "goldenaxe",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Golden Sun",
+        "cover": "placeholder.png",
+        "folder": "goldensun",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Gunstar Heroes",
+        "cover": "placeholder.png",
+        "folder": "gunstarheroes",
+        "tags": [
+            "Shooter",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Harvest Moon",
+        "cover": "placeholder.png",
+        "folder": "harvestmoon",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Harvest Moon 64",
+        "cover": "placeholder.png",
+        "folder": "harvestmoon64",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Hero 3: Flying Robot",
+        "cover": "logo.avif",
+        "folder": "hero3",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Icebreaker",
+        "cover": "placeholder.png",
+        "folder": "icebreaker",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Ice Climber",
+        "cover": "placeholder.png",
+        "folder": "iceclimber",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Illusion of Gaia",
+        "cover": "placeholder.png",
+        "folder": "illusionofgaia",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Jet Force Gemini",
+        "cover": "placeholder.png",
+        "folder": "jetforcegemini",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Jetski Race",
+        "cover": "loading.png",
+        "folder": "jetskirace",
+        "tags": [
+            "Racing",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Just Hit The Button",
+        "cover": "placeholder.png",
+        "folder": "justhitthebutton",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Kid Icarus",
+        "cover": "placeholder.png",
+        "folder": "kidicarus",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Kirby 64",
+        "cover": "placeholder.png",
+        "folder": "kirby64",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Kirby and the Amazing Mirror",
+        "cover": "placeholder.png",
+        "folder": "kirbyamazingmirror",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Kirby Mass Attack",
+        "cover": "placeholder.png",
+        "folder": "kirbymassattack",
+        "tags": [
+            "Platformer",
+            "Action",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Kirby: Power Paintbrush",
+        "cover": "placeholder.png",
+        "folder": "kirbypowerpaintbrush",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Kirby's Dream Land",
+        "cover": "placeholder.png",
+        "folder": "kirbysdreamland",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Kirby's Dream Land 2",
+        "cover": "placeholder.png",
+        "folder": "kirbysdreamland2",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Lego Batman",
+        "cover": "placeholder.png",
+        "folder": "legobatman",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Links Awakening DX",
+        "cover": "placeholder.png",
+        "folder": "linksawakeningdx",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "The Legend of Zelda: A Link To The Past",
+        "cover": "alinktothepast.png",
+        "folder": "linktothepast",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario and Luigi: Partners in Time",
+        "cover": "placeholder.png",
+        "folder": "marioandluigipartnersintime",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Combat",
+        "cover": "placeholder.png",
+        "folder": "mariocombat",
+        "tags": [
+            "Shooter",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Mario Golf",
+        "cover": "placeholder.png",
+        "folder": "mariogolf",
+        "tags": [
+            "Sports",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Kart 64",
+        "cover": "placeholder.png",
+        "folder": "mariokart64",
+        "tags": [
+            "Racing",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Kart Super Circuit",
+        "cover": "placeholder.png",
+        "folder": "mariokartsupercircuit",
+        "tags": [
+            "Racing",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Paint",
+        "cover": "placeholder.png",
+        "folder": "mariopaint",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Party Advance",
+        "cover": "placeholder.png",
+        "folder": "mariopartyadvance",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Pinball Land",
+        "cover": "placeholder.png",
+        "folder": "mariopinballland",
+        "tags": [
+            "Sports",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario Tennis",
+        "cover": "placeholder.png",
+        "folder": "mariotennis",
+        "tags": [
+            "Sports",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mega Man X",
+        "cover": "megamanx.jpg",
+        "folder": "megamanx",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mega Man Zero",
+        "cover": "Mega_Man_Zero_cover.jpg",
+        "folder": "megamanzero",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Metal Gear Solid",
+        "cover": "Metal_Gear_Solid_cover_art.png",
+        "folder": "metalgearsolid",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Metroid",
+        "cover": "metroi.jpg",
+        "folder": "metroid",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Metroid Fusion",
+        "cover": "Metroid_Fusion_box.jpg",
+        "folder": "metroidfusion",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Metroid II",
+        "cover": "metroid2.png",
+        "folder": "metroidii",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Minisho",
+        "cover": "512.png",
+        "folder": "minisho",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Monopoly",
+        "cover": "monopoly.jpg",
+        "folder": "monopoly",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Monster Brawl",
+        "cover": "monsterbrawl.jpeg",
+        "folder": "monsterbrawl",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Mortal Kombat 4",
+        "cover": "Mortal_Kombat_4_cover.jpg",
+        "folder": "mortalkombat4",
+        "tags": [
+            "Fighting",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mother 3",
+        "cover": "mother3.jpg",
+        "folder": "mother3",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Multitask",
+        "cover": "multittaks.png",
+        "folder": "multitask",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Mystical Ninja Starring Goemon",
+        "cover": "mysticalninja.jpeg",
+        "folder": "mysticalninja",
+        "tags": [
+            "Fighting",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Neon Rider",
+        "cover": "neonrider.png",
+        "folder": "neonrider",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "New Super Mario Bros",
+        "cover": "newsupermariobros.jpg",
+        "folder": "newsupermariobros",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Ninja Gaiden",
+        "cover": "ninjagaiden.jpeg",
+        "folder": "ninjagaiden",
+        "tags": [
+            "Fighting",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Oodlegobs",
+        "cover": "oddlegobs.jpeg",
+        "folder": "oodlegobs",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Pacman World",
+        "cover": "pacmanworld.jpeg",
+        "folder": "pacmanworld",
+        "tags": [
+            "Sandbox",
+            "Action",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Papa's Hotdoggeria",
+        "cover": "papashotdoggeria.png",
+        "folder": "papashotdoggeria",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Phantasy Star IV",
+        "cover": "phantasystar4-sq-1643743320841.jpg",
+        "folder": "phantasystariv",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Picross DS",
+        "cover": "picrossds-1649613023700.jpg",
+        "folder": "picrossds",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Portal (Flash)",
+        "cover": "portal.ico",
+        "folder": "portalflash",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Portal 2 (Flash)",
+        "cover": "portal2flash.jpeg",
+        "folder": "portal2flash",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Professor Layton and the Curious Village",
+        "cover": "professor-layton-and-the-curious-village-button-1641604221842.jpg",
+        "folder": "professorlayton",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Quest 64",
+        "cover": "quest64.jpg",
+        "folder": "quest64",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Rabbit Samurai",
+        "cover": "icon-256.png",
+        "folder": "rabbitsamurai",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Raft Wars",
+        "cover": "raft-wars.avif",
+        "folder": "raftwars",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Raft Wars 2",
+        "cover": "raft-wars-2.avif",
+        "folder": "raftwars2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Ranger X",
+        "cover": "rangerx-1660932921478.jpg",
+        "folder": "rangerx",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Rayman 3",
+        "cover": "rayman3.jpeg",
+        "folder": "rayman3",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Ristar",
+        "cover": "ristart.jpeg",
+        "folder": "ristar",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Rocket Soccer",
+        "cover": "splash.webp",
+        "folder": "rocketsoccer",
+        "tags": [
+            "Sports",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Rogue",
+        "cover": "rogue.png",
+        "folder": "rogue",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Sandboxcity",
+        "cover": "Icon_512x512.png",
+        "folder": "sandboxcity",
+        "tags": [
+            "Sandbox",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Scribblenauts",
+        "cover": "scribblenauts.jpg",
+        "folder": "scribblenauts",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Shift",
+        "cover": "shift.png",
+        "folder": "shift",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Shift 2",
+        "cover": "shift2.jpeg",
+        "folder": "shift2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Shift 3",
+        "cover": "shift3.png",
+        "folder": "shift3",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Shift 4",
+        "cover": "Shift-4.webp",
+        "folder": "shift4",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Shining Force",
+        "cover": "shiningforce-1650610401497.jpg",
+        "folder": "shiningforce",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Shinobi III - Return of the Ninja Master",
+        "cover": "shinobi3-sq-1643745022344.jpg",
+        "folder": "shinobiiii",
+        "tags": [
+            "Fighting",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Shop Empire",
+        "cover": "shopempire.jpg",
+        "folder": "shopempire",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Shop Empire Fable",
+        "cover": "Shop-Empire-Fable.jpg",
+        "folder": "shopempirefable",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Shrek 2",
+        "cover": "shrek2.jpg",
+        "folder": "shrek2",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "The Simpsons: Road Rage",
+        "cover": "simpsonsroadrage.jpeg",
+        "folder": "simpsonsroadrage",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Skywire",
+        "cover": "skywire.png",
+        "folder": "skywire",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Skywire 2",
+        "cover": "skywire-2-html5.avif",
+        "folder": "skywire2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Sonic Rush",
+        "cover": "sonicrush.jpeg",
+        "folder": "sonicrush",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Sonic Spinball",
+        "cover": "sonicspinball.ico",
+        "folder": "sonicspinball",
+        "tags": [
+            "Sports",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Sort the Court",
+        "cover": "img/logo.avif",
+        "folder": "sortthecourt",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Space Invaders",
+        "cover": "spaceinvaders.png",
+        "folder": "spaceinvaders",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "The Legend of Zelda: Spirit Tracks",
+        "cover": "The_Legend_of_Zelda_Spirit_Tracks_box_art.jpg",
+        "folder": "spirittracks",
+        "tags": [
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Stair Race 3D",
+        "cover": "favicon.ico",
+        "folder": "stairrace3d",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Steak and Jake",
+        "cover": "steakandjake.png",
+        "folder": "steakandjake",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Stick Kombat",
+        "cover": "stickman-kombat.avif",
+        "folder": "stickkombat",
+        "tags": [
+            "Fighting"
+        ]
+    },
+    {
+        "name": "Stick War 2",
+        "cover": "stickwar2.avif",
+        "folder": "stickwar2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Street Fighter 2",
+        "cover": "streetfighter2.png",
+        "folder": "streetfighter2",
+        "tags": [
+            "Fighting",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Streets of Rage",
+        "cover": "streetsofrage.jpeg",
+        "folder": "streetsofrage",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Streets of Rage 2",
+        "cover": "streetsofrage2.jpeg",
+        "folder": "streetsofrage2",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Bomberman",
+        "cover": "superbomberman.png",
+        "folder": "superbomberman",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Superhero Drop",
+        "cover": "superhero drop.webp",
+        "folder": "superherodrop",
+        "tags": [
+            "Action",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Super Mario Bros",
+        "cover": "supermariobros.webp",
+        "folder": "supermariobros",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Mario Bros 2",
+        "cover": "supermariobros2.jpeg",
+        "folder": "supermariobros2",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Mario Bros 3",
+        "cover": "smb3-1709899677898.webp",
+        "folder": "supermariobros3",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Mario Kart",
+        "cover": "logo.avif",
+        "folder": "supermariokart",
+        "tags": [
+            "Racing",
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Mario Land",
+        "cover": "supermarioland.jpeg",
+        "folder": "supermarioland",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Mario Land 2",
+        "cover": "supermarioland2.jpg",
+        "folder": "supermarioland2",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Mario RPG",
+        "cover": "super-mario-rpg-remake_krwz.128.webp",
+        "folder": "supermariorpg",
+        "tags": [
+            "Platformer",
+            "RPG",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Mario World",
+        "cover": "super-mario-world-1709899758057.webp",
+        "folder": "supermarioworld",
+        "tags": [
+            "Platformer",
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Metroid",
+        "cover": "supermetroid.jpeg",
+        "folder": "supermetroid",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Monkey Ball Jr",
+        "cover": "monkeyballjr-1675104123999.jpg",
+        "folder": "supermonkeyballjr",
+        "tags": [
+            "Sports",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Princess Peach",
+        "cover": "superprincesspeach-1650156712858.jpg",
+        "folder": "superprincesspeach",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Mario and Luigi Superstar Saga",
+        "cover": "placeholder.png",
+        "folder": "superstarsaga",
+        "tags": [
+            "Platformer",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Tennis",
+        "cover": "supertennis.jpeg",
+        "folder": "supertennis",
+        "tags": [
+            "Sports",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Super Treadmill",
+        "cover": "super-treadmill.png",
+        "folder": "supertreadmill",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Swindler",
+        "cover": "swindler-updates-22-02-12.png",
+        "folder": "swindler",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Swords And Sandals",
+        "cover": "Swords_and_Sandals_I-_Gladiator.webp",
+        "folder": "swordsandsandals",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Swords And Sandals 2",
+        "cover": "swordsandsandles2.webp",
+        "folder": "swordsandsandals2",
+        "tags": [
+            "Action",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Tap Road",
+        "cover": "taproad.jpeg",
+        "folder": "taproad",
+        "tags": [
+            "Other",
+            "Unity"
+        ]
+    },
+    {
+        "name": "Test Subject Arena",
+        "cover": "testsubjectarena.jpeg",
+        "folder": "testsubjectarena",
+        "tags": [
+            "Fighting",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Test Subject Complete",
+        "cover": "testsubjectcomplete.png",
+        "folder": "testsubjectcomplete",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "The Sims 2",
+        "cover": "thesims2.jpeg",
+        "folder": "thesims2",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "The Sims 3",
+        "cover": "thesims3.webp",
+        "folder": "thesims3",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Turok: Dinosaur Hunter",
+        "cover": "turok.jpeg",
+        "folder": "turokdinosaurhunter",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Twin Shot",
+        "cover": "logo.avif",
+        "folder": "twinshot",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Twin Shot 2",
+        "cover": "twinshot2.jpeg",
+        "folder": "twinshot2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Vectorman",
+        "cover": "vectorman-1648596388439.jpg",
+        "folder": "vectorman",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Vectorman 2",
+        "cover": "Vectorman2.jpg",
+        "folder": "vectorman2",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Wario Land 4",
+        "cover": "warioland4-1654102202160.jpg",
+        "folder": "warioland4",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Wario Land II",
+        "cover": "Wario_Land_II_NA_Box_Art.jpg",
+        "folder": "wariolandii",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Wario's Woods",
+        "cover": "placeholder.png",
+        "folder": "warioswoods",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "WarioWare",
+        "cover": "Warioware1box.jpg",
+        "folder": "warioware",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "WarioWare: DIY",
+        "cover": "wariowarediy-sq-1644007189616.jpg",
+        "folder": "wariowarediy",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "WarioWare: Touched",
+        "cover": "wariowaretouched.jpeg",
+        "folder": "wariowaretouched",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Waterworks",
+        "cover": "banner.png",
+        "folder": "waterworks",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Wave Race 64",
+        "cover": "cover.jpg",
+        "folder": "waverace64",
+        "tags": [
+            "Racing",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Worms: World Party",
+        "cover": "wormsworldparty.jpg",
+        "folder": "wormsworldparty",
+        "tags": [
+            "Sandbox",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Yoshi's Island",
+        "cover": "yoshisisland.jpg",
+        "folder": "yoshisisland",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Yoshi's Story",
+        "cover": "yoshisstory.jpeg",
+        "folder": "yoshisstory",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Zombotron",
+        "cover": "zombotron.webp",
+        "folder": "zombotron",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Zombotron 2",
+        "cover": "zombotron2.webp",
+        "folder": "zombotron2",
+        "tags": [
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Peggle",
+        "cover": "peggle.jpeg",
+        "folder": "peggle",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Gacha Life",
+        "cover": "gachalife.png",
+        "folder": "gachalife",
+        "tags": [
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Gacha Club",
+        "cover": "gachaclub.png",
+        "folder": "gachaclub",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Gachaverse",
+        "cover": "gachaverse.png",
+        "folder": "gachaverse",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Desmos",
+        "cover": "favicon.ico",
+        "folder": "desmos",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Image Clipboard",
+        "cover": "favicon.ico",
+        "folder": "imageclipboard",
+        "tags": [
+            "RPG"
+        ]
+    },
+    {
+        "name": "cobalt",
+        "cover": "cover.png",
+        "folder": "cobalt",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Ruffle",
+        "cover": "cover.png",
+        "folder": "ruffle",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "ZIP Unarchiver",
+        "cover": "cover.png",
+        "folder": "zip",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "EmulatorJS",
+        "cover": "cover.png",
+        "folder": "emu",
+        "tags": [
+            "Other",
+            "Emulator"
+        ]
+    },
+    {
+        "name": "Scratch 1",
+        "cover": "cover.png",
+        "folder": "scratch1",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "AyunWebEPK",
+        "cover": "cover.png",
+        "folder": "ayun",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Scratch 2",
+        "cover": "cover.png",
+        "folder": "scratch2",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "SB2 to SWF",
+        "cover": "cover.svg",
+        "folder": "sb2toswf",
+        "tags": [
+            "Other",
+            "Flash"
+        ]
+    },
+    {
+        "name": "Windows 11",
+        "cover": "cover.png",
+        "folder": "11",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Javascript Deobfuscator",
+        "cover": "cover.svg",
+        "folder": "deobsfucator",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Code Editor",
+        "cover": "cover.svg",
+        "folder": "code",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "Turbowarp",
+        "cover": "cover.svg",
+        "folder": "turbowarp",
+        "tags": [
+            "Racing"
+        ]
+    },
+    {
+        "name": "Calculator",
+        "cover": "cover.svg",
+        "folder": "calc",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "GodoBlocks",
+        "cover": "cover.png",
+        "folder": "godo",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "Etch a Sketch",
+        "cover": "logo2.webp",
+        "folder": "etchasketch",
+        "tags": [
+            "Other"
+        ]
+    },
+    {
+        "name": "WebGL Fluid Sim",
+        "cover": "icon.png",
+        "folder": "fluidsim",
+        "tags": [
+            "Sandbox"
+        ]
+    },
+    {
+        "name": "v86",
+        "cover": "favicon.ico",
+        "folder": "v86",
+        "tags": [
+            "Other"
+        ]
+    }
+]

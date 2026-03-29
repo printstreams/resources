@@ -1,0 +1,97 @@
+[
+	{
+		"name": "Desmos", 
+		"directory": "desmos",
+		"image": "favicon.ico"
+	},
+	{
+		"name": "Image Clipboard", 
+		"directory": "imageclipboard",
+		"image": "favicon.ico"
+	},
+	{
+		"name": "cobalt", 
+		"directory": "cobalt",
+		"image": "cover.png"
+	},
+	{
+		"name": "Ruffle", 
+		"directory": "ruffle",
+		"image": "cover.png"
+	},
+	{
+		"name": "ZIP Unarchiver", 
+		"directory": "zip",
+		"image": "cover.png"
+	},
+	{
+		"name": "EmulatorJS", 
+		"directory": "emu",
+		"image": "cover.png"
+	},
+	{
+		"name": "Scratch 1", 
+		"directory": "scratch1",
+		"image": "cover.png"
+	},
+	{
+		"name": "AyunWebEPK",
+		"directory": "ayun",
+		"image": "cover.png"
+	},
+	{
+		"name": "Scratch 2",
+		"directory": "scratch2",
+		"image": "cover.png"
+	},
+	{
+		"name": "SB2 to SWF",
+		"directory": "sb2toswf",
+		"image": "cover.svg"
+	},
+	{
+		"name": "Windows 11",
+		"directory": "11",
+		"image": "cover.png"
+	},
+	{
+		"name": "Javascript Deobfuscator",
+		"directory": "deobsfucator",
+		"image": "cover.svg"
+	},
+	{
+		"name": "Code Editor",
+		"directory": "code",
+		"image": "cover.svg"
+	},
+	{
+		"name": "Turbowarp",
+		"directory": "turbowarp",
+		"image": "cover.svg"
+	},
+	{
+		"name": "Calculator",
+		"image": "cover.svg",
+		"directory": "calc"
+	},
+	{
+		"name": "GodoBlocks", 
+		"directory": "godo",
+		"image": "cover.png"
+	},
+	{
+		"name": "Etch a Sketch", 
+		"directory": "etchasketch",
+		"image": "logo2.webp"
+	},
+	{
+		"name": "WebGL Fluid Sim", 
+		"directory": "fluidsim",
+		"image": "icon.png"
+	},
+	{
+		"name": "v86", 
+		"directory": "v86",
+		"image": "favicon.ico"
+	}
+]
