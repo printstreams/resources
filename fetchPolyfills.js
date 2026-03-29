@@ -31,16 +31,16 @@
 
       if (fmt === null) {
         res = await _nativeFetch(pad, partInit);
-        if (res.status === 404) {
+        if (res.status === 404 || res.status === 403) {
           res = await _nativeFetch(raw, partInit);
-          if (res.status === 404) break;
+          if (res.status === 404 || res.status === 403) break;
           fmt = 'raw';
         } else {
           fmt = 'padded';
         }
       } else {
         res = await _nativeFetch(fmt === 'padded' ? pad : raw, partInit);
-        if (res.status === 404) break;
+        if (res.status === 404 || res.status === 403) break;
       }
 
       if (!res.ok) break;
@@ -125,7 +125,7 @@
     }
 
     return _nativeFetch(input, init).then(async function (res) {
-      if (res.status !== 404) return res;
+      if (res.status !== 404 && res.status !== 403) return res;
 
       var parts = await fetchAllParts(url, effectiveInit);
       if (!parts) return res;
@@ -171,7 +171,7 @@
     var real = this._real;
     EVENT_NAMES.forEach(function (evName) {
       real.addEventListener(evName, function (e) {
-        if (evName === 'readystatechange' && real.readyState === 4 && real.status === 404 && !self._retried) {
+        if (evName === 'readystatechange' && real.readyState === 4 && (real.status === 404 || real.status === 403) && !self._retried) {
           self._retried = true;
           self._suppress = true;
 
